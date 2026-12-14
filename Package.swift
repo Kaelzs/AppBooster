@@ -66,13 +66,13 @@ let package = Package(
             dependencies: [
                 "FoundationMacrosImpl",
                 "FoundationMacroShared",
-                "MacroExtensions",
             ]
         ),
         .testTarget(
             name: "FoundationMacrosTests",
             dependencies: [
                 "FoundationExtensions",
+                "FoundationMacrosImpl",
                 .product(name: "SwiftSyntaxMacrosTestSupport", package: "swift-syntax"),
                 .product(name: "MacroTesting", package: "swift-macro-testing"),
             ]
@@ -95,13 +95,13 @@ let package = Package(
             dependencies: [
                 "UIKitMacrosImpl",
                 "UIKitMacroShared",
-                "MacroExtensions",
             ]
         ),
         .testTarget(
             name: "UIKitMacrosTests",
             dependencies: [
                 "UIKitExtensions",
+                "UIKitMacrosImpl",
                 .product(name: "SwiftSyntaxMacrosTestSupport", package: "swift-syntax"),
                 .product(name: "MacroTesting", package: "swift-macro-testing"),
             ]
